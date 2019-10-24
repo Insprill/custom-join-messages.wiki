@@ -1,4 +1,6 @@
 Commands:
+- cjm reload - Reloads the plugin
+- cjm help - Shows the help page
 - cjm set firstjoinmessage <message > - Sets the first join message
 - cjm set joinmessage <message> - Sets the join message;
 - cjm set privatefirstjoinmessage <message> - Sets the private join message
