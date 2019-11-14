@@ -6,3 +6,5 @@ Commands:
 - cjm set privatefirstjoinmessage <message> - Sets the private join message
 - cjm set privatejoinmessage <message> - Sets the private join message
 - cjm set quitjoinmessage <message> - Sets the quit message
+- cjm enable (firstjoinmessage/ joinmessage/ privatefirstjoinmessage/ privatejoinmessage/ quitjoinmessage) - Enables specified message
+- cjm disable (firstjoinmessage/ joinmessage/ privatefirstjoinmessage/ privatejoinmessage/ quitjoinmessage) - Disables specified message
