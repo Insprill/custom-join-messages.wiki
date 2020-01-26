@@ -1,13 +1,15 @@
-Commands:
-- cjm reload - Reloads the plugin.
-- cjm help (1/2) - Shows the help page.
-
-- cjm set (firstjoinmessage/ joinmessage/ privatefirstjoinmessage/ privatejoinmessage/ quitjoinmessage) <message> - Sets specified message.
-
-- cjm enable (firstjoinmessage/ joinmessage/ privatefirstjoinmessage/ privatejoinmessage/ quitjoinmessage) - Enables specified message.
-
-- cjm disable (firstjoinmessage/ joinmessage/ privatefirstjoinmessage/ privatejoinmessage/ quitjoinmessage) - Disables specified message.
-
-- cjm placeholders  - Shows all available placeholders
-
-- cjm version - Shows plugin version
+- /cje help (1/2) - Opens help page 1, 2, or 3
+- /cje reload - Reloads config
+- /cje placeholders - Shows all available placeholders
+- /cje version - Shows plugin & spigot version. Mostly used for troubleshooting
+- /cje set firstjoinmessage <message> - Sets the first join message
+- /cje set joinmessage <message> - Sets the join message
+- /cje set privatefirstjoinmessage <message> - Sets the private join message
+- /cje set privatejoinmessage <message> - Sets the private join message
+- /cje set quitjoinmessage <message> - Sets the quit message
+- /cje (enable/ disable) firstjoinmessage - Enables or disables the first join message
+- /cje (enable/ disable) joinmessage - Enables or disables the join message
+- /cje (enable/ disable) privatefirstjoinmessage - Enables or disables the private first join message
+- /cje (enable/ disable) privatejoinmessage - Enables or disables the private join message
+- /cje (enable/ disable) quitjoinmessage - Enables or disables the quit message
+- /cje (enable/ disable) reloadafterchange - Enables or disables teleporting players on join
