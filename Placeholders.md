@@ -1,0 +1,4 @@
+- %name% - Players name
+- %displayname% - Players display name
+- %prefix% - Players Prefix
+- %suffix% - Players Suffix
