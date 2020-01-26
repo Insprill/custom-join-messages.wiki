@@ -1,5 +1,5 @@
 - cje.admin - Allows full use of the plugin
-- cje.update - Allows players to get update notification
+- cje.update - Allows players to get update notifications
 - cje.set - Allows players to use the /cje set command
 - cje.enable - Allows players to use the /cje enable command
 - cje.disable - Allows players to use the /cje disable command
