@@ -1,4 +1,4 @@
 - %name% - Players name
 - %displayname% - Players display name
-- %prefix% - Players Prefix
-- %suffix% - Players Suffix
+- %prefix% - Players Prefix (requires Vault)
+- %suffix% - Players Suffix (requires Vault)
