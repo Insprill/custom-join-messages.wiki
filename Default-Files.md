@@ -1,4 +1,4 @@
-`##########################################
+```##########################################
 #                                        #
 #          Custom Join Messages          #
 #              by Insprill               #
@@ -17,7 +17,7 @@ EnablePrivateJoinMessage: true
 EnableJoinMessage: true
 #
 # Quit
-EnableQuitMessage: true`
+EnableQuitMessage: true```
 
 `# Default Placeholders
 # %displayname% -> Players Display Name
