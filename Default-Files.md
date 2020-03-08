@@ -1,4 +1,5 @@
-```##########################################
+```
+##########################################
 #                                        #
 #          Custom Join Messages          #
 #              by Insprill               #
@@ -19,7 +20,8 @@ EnableJoinMessage: true
 # Quit
 EnableQuitMessage: true```
 
-`# Default Placeholders
+```
+# Default Placeholders
 # %displayname% -> Players Display Name
 # %name% -> Players Name
 # %prefix% -> Players Prefix
@@ -34,4 +36,4 @@ PrivateJoinMessage: '&7Welcome back, %name%! '
 JoinMessage: '&a%name% &7has joined!'
 #
 # Quit
-QuitMessage: '&a%name% &7has left!'`
+QuitMessage: '&a%name% &7has left!```
