@@ -1,3 +1,5 @@
+**Note: Only cjm.admin is working as of version 10**
+
 - cje.admin - Allows full use of the plugin
 - cje.update - Allows players to get update notifications
 - cje.set - Allows players to use the /cje set command
