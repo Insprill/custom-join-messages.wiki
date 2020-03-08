@@ -1,15 +1,18 @@
-- /cje help (1/2) - Opens help page 1, 2, or 3
-- /cje reload - Reloads config
-- /cje placeholders - Shows all available placeholders
-- /cje version - Shows plugin & spigot version. Mostly used for troubleshooting
-- /cje set firstjoinmessage <message> - Sets the first join message
-- /cje set joinmessage <message> - Sets the join message
-- /cje set privatefirstjoinmessage <message> - Sets the private join message
-- /cje set privatejoinmessage <message> - Sets the private join message
-- /cje set quitjoinmessage <message> - Sets the quit message
-- /cje (enable/ disable) firstjoinmessage - Enables or disables the first join message
-- /cje (enable/ disable) joinmessage - Enables or disables the join message
-- /cje (enable/ disable) privatefirstjoinmessage - Enables or disables the private first join message
-- /cje (enable/ disable) privatejoinmessage - Enables or disables the private join message
-- /cje (enable/ disable) quitjoinmessage - Enables or disables the quit message
-- /cje (enable/ disable) reloadafterchange - Enables or disables teleporting players on join
+
+- /cjm help (1/2) - Opens help page 1 or 2
+- /cjm reload - Reloads config
+- /cjm set firstjoinmessage <message> - Sets the first join message
+- /cjm set joinmessage <message> - Sets the join message
+- /cjm set privatefirstjoinmessage <message> - Sets the private join message
+- /cjm set privatejoinmessage <message> - Sets the private join message
+- /cjm set quitjoinmessage <message> - Sets the quit message
+- /cjm (enable/ disable) firstjoinmessage - Enables or disables the first join message
+- /cjm (enable/ disable) joinmessage - Enables or disables the join message
+- /cjm (enable/ disable) privatefirstjoinmessage - Enables or disables the private first join message
+- /cjm (enable/ disable) privatejoinmessage - Enables or disables the private join message
+- /cjm (enable/ disable) quitmessage - Enables or disables the quit message
+- /cjm (enable/ disable) autoreload - Enables or disables the auto reload feature
+- /cjm (enable/ disable) updatenotifaction - Enables or disables the update notification on join
+- /cjm placeholders - Shows all placeholders
+- /cjm version - View plugin version
+- /cjm update - Checks if any updates are available
