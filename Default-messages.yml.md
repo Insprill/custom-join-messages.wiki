@@ -10,8 +10,8 @@ PrivateFirstJoinMessage: '&7Welcome to our server, %name%!'
 FirstJoinMessage: '&a%name% &7has joined the server for the first time!'
 #
 # Join
-PrivateJoinMessage: '&7Welcome back, %name%! '
+PrivateJoinMessage: '&7Welcome back, %name%!'
 JoinMessage: '&a%name% &7has joined!'
 #
 # Quit
-QuitMessage: '&a%name% &7has left!```
+QuitMessage: '&a%name% &7has left!
