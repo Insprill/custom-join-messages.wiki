@@ -18,4 +18,4 @@ EnablePrivateJoinMessage: true
 EnableJoinMessage: true
 #
 # Quit
-EnableQuitMessage: true```
+EnableQuitMessage: true
