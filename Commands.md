@@ -1,18 +1,8 @@
 
 - /cjm help (1/2) - Opens help page 1 or 2
 - /cjm reload - Reloads config
-- /cjm set firstjoinmessage <message> - Sets the first join message
-- /cjm set joinmessage <message> - Sets the join message
-- /cjm set privatefirstjoinmessage <message> - Sets the private join message
-- /cjm set privatejoinmessage <message> - Sets the private join message
-- /cjm set quitjoinmessage <message> - Sets the quit message
-- /cjm (enable/ disable) firstjoinmessage - Enables or disables the first join message
-- /cjm (enable/ disable) joinmessage - Enables or disables the join message
-- /cjm (enable/ disable) privatefirstjoinmessage - Enables or disables the private first join message
-- /cjm (enable/ disable) privatejoinmessage - Enables or disables the private join message
-- /cjm (enable/ disable) quitmessage - Enables or disables the quit message
-- /cjm (enable/ disable) autoreload - Enables or disables the auto reload feature
-- /cjm (enable/ disable) updatenotifaction - Enables or disables the update notification on join
-- /cjm placeholders - Shows all placeholders
-- /cjm version - View plugin version
-- /cjm update - Checks if any updates are available
+- /cjm add <message type> <message> - Adds the specified message to the list of messages
+- /cjm remove <message type> <which message starting from 0> - Removes the specified message from the list
+- /cjm get <message type> <which message starting from 0> - Shows you the specified message. Useful for removing the correct message
+- /cjm enable <message type> - Enables the specified message type
+- /cjm enable autoreload - Enables the auto reload feature
