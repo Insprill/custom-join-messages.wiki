@@ -1,4 +1,4 @@
-`##########################################
+```##########################################
 #                                        #
 #          Custom Join Messages          #
 #              by Insprill               #
@@ -26,4 +26,4 @@ RadiusJoinMessages:
 EnableQuitMessage: true
 RadiusQuitMessages:
   Enabled: false
-  Range: 100`
+  Range: 100```
