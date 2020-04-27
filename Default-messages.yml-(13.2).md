@@ -1,13 +1,15 @@
 ```yaml
-# Default Placeholders
+# Default Placeholderss
+#
 # %displayname% -> Players Display Name
 # %name% -> Players Name
 # %prefix% -> Players Prefix
 # %suffix% -> Players Suffix
+# %joinamount% -> The amount of players who have joined
 #
 # First Join
 PrivateFirstJoinMessage: 
-  - '&7Welcome to our server, %name%!'
+  - '&7Welcome to our server, %name%! &8(&a#%joinamount%&8)'
 FirstJoinMessage: 
   - '&a%name% &7has joined the server for the first time!'
 #
