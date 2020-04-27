@@ -2,3 +2,4 @@
 - %displayname% - Players display name
 - %prefix% - Players Prefix (requires Vault)
 - %suffix% - Players Suffix (requires Vault)
+- %joinamount% - Amount of players who have joined the server
