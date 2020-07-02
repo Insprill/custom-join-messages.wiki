@@ -11,9 +11,9 @@
 #
 First-Join:
   Public:
-    - '&a%name% &7has joined the server for the first time!'
+    - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
   Private:
-    - '&7Welcome to our server, %name%! &8(&a#%joinamount%&8)'
+    - '&7Welcome to our server, %name%!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
     # You can add as many permission groups as you'd like with any names (as long as the name follows Bukkits permission formats).
@@ -22,9 +22,9 @@ First-Join:
     1:
       Permission: cjm.group1
       Public:
-        - '&a%name% &7has joined the server for the first time!'
+        - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
       Private:
-        - '&7Welcome to our server, %name%! &8(&a#%joinamount%&8)'
+        - '&7Welcome to our server, %name%!'
 
 Join:
   Public:
