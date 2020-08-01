@@ -13,8 +13,9 @@ First-Join:
     Enabled: true
     Permission-Based: false
     CenterMessage: false
-    # Delay in ticks before message is sent
+    # Delay in milliseconds before message is sent
     MessageDelay: 0
+    Broadcast-To-Console: true
     RadiusMessage:
       Enabled: false
       # Only use whole numbers!!!
@@ -32,8 +33,9 @@ Join:
     Enabled: true
     Permission-Based: false
     CenterMessage: false
-    # Delay in ticks before message is sent
+    # Delay in milliseconds before message is sent
     MessageDelay: 0
+    Broadcast-To-Console: true
     RadiusMessage:
       Enabled: false
       # Only use whole numbers!!!
@@ -51,9 +53,41 @@ Quit:
     Enabled: true
     Permission-Based: false
     CenterMessage: false
-    # Delay in ticks before message is sent
+    # Delay in milliseconds before message is sent
     MessageDelay: 0
+    Broadcast-To-Console: true
     RadiusMessage:
       Enabled: false
       # Only use whole numbers!!!
       Range: 100
+#
+#
+#
+# This is used to store whether each player has certain messages turned on or off.
+# Choose between 'YAML' and 'MySQL'.
+#
+Storage-Type: 'YAML'
+#
+# This is only used if Storage-Type is set to MySQL
+MySQL:
+  Host: "localhost"
+  Port: "3306"
+  Database: "cjm"
+  Username: "root"
+  Password: ""
+  autoReconnect: true
+  #
+  #
+  # DO NOT TOUCH THESE IF YOU DON'T KNOW WHAT YOU'RE DOING!!!
+  #
+  #
+  # Use SSL when communicating with the server (true/false).
+  useSLL: true
+  # If "useSSL" is set to "true", should the driver verify the server's certificate?
+  verifyServerCertificate: false
+  # Maximum number of reconnects to attempt if autoReconnect is true, default is '3'.
+  maxReconnects: 3
+  # If autoReconnect is enabled, the initial time to wait between re-connect attempts (in seconds, defaults to '2').
+  initialTimeout: 2
+  # Use zlib compression when communicating with the server (true/false)? Defaults to 'false'.
+  useCompression: false
