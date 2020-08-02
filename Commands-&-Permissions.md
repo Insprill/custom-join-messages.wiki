@@ -5,6 +5,6 @@
 
 - /cjm placeholders - Shows all default placeholders
 
-- /cjm update - Checks if there is any updates available
+- /cjm update - Checks if there are any updates available
 
 - /cjm version - Shows version for CJM, Vault, PAPI, and server software. Mainly just for troubleshooting
