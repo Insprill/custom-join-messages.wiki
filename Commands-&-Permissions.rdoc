@@ -1,3 +1,5 @@
+ cjm.use:
+    Allows base command "/cjm" to be used 
 
  /cjm help:
     Description: Shows help page
