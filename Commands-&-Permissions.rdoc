@@ -1,0 +1,20 @@
+
+ /cjm help:
+    Description: Shows help page
+    Permission: cjm.command.help
+
+ /cjm reload
+    Description: Reloads config
+    Permission: cjm.command.reload
+
+ /cjm placeholders
+    Description: Shows all default placeholders
+    Permission: cjm.command.placeholders
+
+ /cjm update
+    Description: Checks if there are any updates available & shows update message when joining the server
+    Permission: cjm.command.update
+
+ /cjm version
+    Description: Shows version for CJM, Vault, PAPI, Java, and server software. Also shows update message when joining the server
+    Permission: cjm.command.version
