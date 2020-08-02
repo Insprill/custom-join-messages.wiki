@@ -3,6 +3,18 @@
     Description: Shows help page
     Permission: cjm.command.help
 
+  /cjm joindate <player>
+    Description: Shows date the specified player joined for the first time
+    Permission: cjm.command.joindate
+
+  /cjm joinmessage <on/off/toggle>
+    Description: Changes whether messages are sent when you join
+    Permission: cjm.command.joinmessage
+
+  /cjm quitmessage <on/off/toggle>
+    Description: Changes whether messages are sent when you quit
+    Permission: cjm.command.quitmessage
+
  /cjm reload
     Description: Reloads config
     Permission: cjm.command.reload
