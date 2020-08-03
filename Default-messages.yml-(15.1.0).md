@@ -21,9 +21,9 @@ First-Join:
     - '&7Welcome to our server, &8%name%!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
-    # You can add as many permission groups as you'd like with any names (as long as the name follows Bukkits permission formats).
-    # If you use different messages for different ranks, and those ranks parent off each other, you will
-    # need to deny the lower permissions or else they will all get sent.
+    # You can add as many permission groups as you'd like. The permission nodes must
+    # follow this format: "cjm.something" or "cjm.something.else".
+    # If a player has multiple permissions, only the one with the highest number will be sent.
     1:
       Permission: cjm.group1
       Public:
@@ -38,9 +38,9 @@ Join:
     - '&7Welcome back, &8%name%&7!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
-    # You can add as many permission groups as you'd like with any names (as long as the name follows Bukkits permission formats).
-    # If you use different messages for different ranks, and those ranks parent off each other, you will
-    # need to deny the lower permissions or else they will all get sent.
+    # You can add as many permission groups as you'd like. The permission nodes must
+    # follow this format: "cjm.something" or "cjm.something.else".
+    # If a player has multiple permissions, only the one with the highest number will be sent.
     1:
       Permission: cjm.group1
       Public:
@@ -53,9 +53,9 @@ Quit:
     - '&a%name% &7has left!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
-    # You can add as many permission groups as you'd like with any names (as long as the name follows Bukkits permission formats).
-    # If you use different messages for different ranks, and those ranks parent off each other, you will
-    # need to deny the lower permissions or else they will all get sent.
+    # You can add as many permission groups as you'd like. The permission nodes must
+    # follow this format: "cjm.something" or "cjm.something.else".
+    # If a player has multiple permissions, only the one with the highest number will be sent.
     1:
       Permission: cjm.group1
       Public:
