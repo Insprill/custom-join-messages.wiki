@@ -1,14 +1,27 @@
 Version 15.1.1
 ```yaml
 # Default Placeholders:
+#
 # %name% -> Players Name
 # %displayname% -> Players Display Name
 # %prefix% -> Players Prefix
 # %suffix% -> Players Suffix
 # %joinamount% -> The amount of players who have joined
 #
+#
 # To add multiple lines, use "\n"
 # For random messages, just add to the list and the plugin will pick one
+#
+#
+# All messages support JSON!
+#
+# You can use https://minecraft.tools/en/tellraw.php to create JSON messages, just remember
+# you need to add a backwards slash ( \ ) in front of all double quotes but the first and last one!
+# Also make sure you are using double quotes to surround the message
+#
+# Here is a pre-made first join message to help you get started (1.16) :)
+# - " {\"text\":\"&a%name% &7has joined the server for the first time!\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://namemc.com/profile/%name%\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"&8(&a#%joinamount%&8)\"}}"
+#
 #
 #
 # This doesn't apply to reload
