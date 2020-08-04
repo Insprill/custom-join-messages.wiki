@@ -92,3 +92,6 @@ MySQL:
   initialTimeout: 2
   # Use zlib compression when communicating with the server (true/false)? Defaults to 'false'.
   useCompression: false
+#
+#
+DisableUpdateChecker: false
