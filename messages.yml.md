@@ -44,7 +44,8 @@ First-Join:
         - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
       Private:
         - '&7Welcome to our server, &8%name%!'
-
+#
+#
 Join:
   Public:
     - '&a%name% &7has joined!'
@@ -61,7 +62,8 @@ Join:
         - '&a%name% &7has joined!'
       Private:
         - '&7Welcome back, &8%name%&7!'
-
+#
+#
 Quit:
   Public:
     - '&a%name% &7has left!'
@@ -74,7 +76,8 @@ Quit:
       Permission: cjm.group1
       Public:
         - '&a%name% &7has left!'
-
+#
+#
 Commands:
   No-Permission: '&cYou do not have permission to use this command!'
   joinmessage:
