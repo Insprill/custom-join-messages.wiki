@@ -31,7 +31,6 @@ Version 15.2.0
 # - " {\"text\":\"&a%name% &7has joined the server for the first time!\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://namemc.com/profile/%name%\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"&8(&a#%joinamount%&8)\"}}"
 #
 #
-#
 Prefix: '&8[&2Custom Join Messages&8] '
 #
 #
