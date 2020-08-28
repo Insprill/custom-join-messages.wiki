@@ -8,9 +8,17 @@ Version 15.2.0
 # %suffix% -> Players Suffix
 # %joinamount% -> The amount of players who have joined
 #
+# All placeholders from PlaceholderAPI can be used in all messages
 #
-# To add multiple lines, use "\n"
-# For random messages, just add to the list and the plugin will pick one
+# To add multiple lines, just add to the message lists.
+# For random messages, add another number with more messages, like this:
+#
+#   Public:
+#     1:
+#       - '&a%name% &7has joined!'
+#       - '&7say hi!'
+#     2:
+#       - '&a%name% &7has joined the server!'
 #
 #
 # All messages support JSON!
@@ -24,15 +32,16 @@ Version 15.2.0
 #
 #
 #
-# This doesn't apply to reload
 Prefix: '&8[&2Custom Join Messages&8] '
 #
 #
 First-Join:
   Public:
-    - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
+    1:
+      - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
   Private:
-    - '&7Welcome to our server, &8%name%!'
+    1:
+      - '&7Welcome to our server, &8%name%!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
     # You can add as many permission groups as you'd like. The permission nodes must
@@ -41,16 +50,20 @@ First-Join:
     1:
       Permission: cjm.group1
       Public:
-        - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
+        1:
+          - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
       Private:
-        - '&7Welcome to our server, &8%name%!'
+        1:
+          - '&7Welcome to our server, &8%name%!'
 #
 #
 Join:
   Public:
-    - '&a%name% &7has joined!'
+    1:
+      - '&a%name% &7has joined!'
   Private:
-    - '&7Welcome back, &8%name%&7!'
+    1:
+      - '&7Welcome back, &8%name%&7!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
     # You can add as many permission groups as you'd like. The permission nodes must
@@ -59,14 +72,17 @@ Join:
     1:
       Permission: cjm.group1
       Public:
-        - '&a%name% &7has joined!'
+        1:
+          - '&a%name% &7has joined!'
       Private:
-        - '&7Welcome back, &8%name%&7!'
+        1:
+          - '&7Welcome back, &8%name%&7!'
 #
 #
 Quit:
   Public:
-    - '&a%name% &7has left!'
+    1:
+      - '&a%name% &7has left!'
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
     # You can add as many permission groups as you'd like. The permission nodes must
@@ -75,7 +91,8 @@ Quit:
     1:
       Permission: cjm.group1
       Public:
-        - '&a%name% &7has left!'
+        1:
+          - '&a%name% &7has left!'
 #
 #
 Commands:
