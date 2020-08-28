@@ -24,7 +24,7 @@ Version 15.2.0
 # All messages support JSON!
 #
 # You can use https://minecraft.tools/en/tellraw.php to create JSON messages, just remember
-# YOU NEED TO ADD A BACKSLASH ( \ ) IN FRONT OF ALL DOUBLE QUOTES EXCEPT FOR THE THE FIRST AND LAST ONES!
+# YOU NEED TO ADD A BACKSLASH ( \ ) IN FRONT OF ALL DOUBLE QUOTES EXCEPT FOR THE FIRST AND LAST ONES!
 # Also make sure you are using double quotes to surround the message
 #
 # Here is a pre-made first join message to help you get started (1.16) :)
