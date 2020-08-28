@@ -3,7 +3,7 @@ Version 15.2.0
 # Default Placeholders:
 #
 # %name% -> Players Name
-# %displayname% -> Players Display Name
+# %displayname% -> Players Display Name     NOTE: If using essentials, you need to download the Player expansion for PAPI and use %player_displayname% to get players nicknames!
 # %prefix% -> Players Prefix
 # %suffix% -> Players Suffix
 # %joinamount% -> The amount of players who have joined
@@ -24,7 +24,7 @@ Version 15.2.0
 # All messages support JSON!
 #
 # You can use https://minecraft.tools/en/tellraw.php to create JSON messages, just remember
-# you need to add a backwards slash ( \ ) in front of all double quotes but the first and last one!
+# YOU NEED TO ADD A BACKSLASH ( \ ) IN FRONT OF ALL DOUBLE QUOTES EXCEPT FOR THE THE FIRST AND LAST ONES!
 # Also make sure you are using double quotes to surround the message
 #
 # Here is a pre-made first join message to help you get started (1.16) :)
