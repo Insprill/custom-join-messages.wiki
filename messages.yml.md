@@ -3,7 +3,7 @@ Version 15.2.0
 # Default Placeholders:
 #
 # %name% -> Players Name
-# %displayname% -> Players Display Name     NOTE: If using essentials, you need to download the Player expansion for PAPI and use %player_displayname% to get players nicknames!
+# %displayname% -> Players Display Name
 # %prefix% -> Players Prefix
 # %suffix% -> Players Suffix
 # %joinamount% -> The amount of players who have joined
