@@ -23,12 +23,8 @@ Version 15.2.0
 #
 # All messages support JSON!
 #
-# You can use https://minecraft.tools/en/tellraw.php to create JSON messages, just remember
-# YOU NEED TO ADD A BACKSLASH ( \ ) IN FRONT OF ALL DOUBLE QUOTES EXCEPT FOR THE FIRST AND LAST ONES!
-# Also make sure you are using double quotes to surround the message
-#
-# Here is a pre-made first join message to help you get started (1.16) :)
-# - " {\"text\":\"&a%name% &7has joined the server for the first time!\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://namemc.com/profile/%name%\"},\"hoverEvent\":{\"action\":\"show_text\",\"value\":\"&8(&a#%joinamount%&8)\"}}"
+# You can use https://minecraft.tools/en/tellraw.php to create JSON messages
+#  just remember to surround the JSON part with ( ' ' ).
 #
 #
 Prefix: '&8[&2Custom Join Messages&8] '
@@ -37,7 +33,7 @@ Prefix: '&8[&2Custom Join Messages&8] '
 First-Join:
   Public:
     1:
-      - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
+      - '{"text":"&a%name% &7has joined the server for the first time!","clickEvent":{"action":"open_url","value":"https://namemc.com/profile/%name%"},"hoverEvent":{"action":"show_text","value":"&8(&a#%joinamount%&8)"}}'
   Private:
     1:
       - '&7Welcome to our server, &8%name%!'
@@ -106,3 +102,6 @@ Commands:
     Disable: '&aYou have &cdisabled &aquit messages!'
     Already-Enabled: '&cYou already have quit messages enabled!'
     Already-Disabled: '&cYou already have quit messages disabled!'
+
+# DO NOT TOUCH!!
+version: "1"
