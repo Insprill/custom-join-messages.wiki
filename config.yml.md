@@ -15,6 +15,7 @@ First-Join:
     Permission-Based: false
     CenterMessage: false
     # Delay in milliseconds before message is sent
+    # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
     Broadcast-To-Console: true
     RadiusMessage:
@@ -26,6 +27,7 @@ First-Join:
     Permission-Based: false
     CenterMessage: false
     # Delay in ticks before message is sent
+    # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
 #
 #
@@ -35,6 +37,7 @@ Join:
     Permission-Based: false
     CenterMessage: false
     # Delay in milliseconds before message is sent
+    # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
     Broadcast-To-Console: true
     RadiusMessage:
@@ -46,6 +49,7 @@ Join:
     Permission-Based: false
     CenterMessage: false
     # Delay in ticks before message is sent
+    # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
 #
 #
@@ -86,12 +90,15 @@ MySQL:
   useSLL: true
   # If "useSSL" is set to "true", should the driver verify the server's certificate?
   verifyServerCertificate: false
-  # Maximum number of reconnects to attempt if autoReconnect is true, default is '3'.
-  maxReconnects: 3
-  # If autoReconnect is enabled, the initial time to wait between re-connect attempts (in seconds, defaults to '2').
-  initialTimeout: 2
+  # Maximum number of reconnects to attempt if autoReconnect is true, default is '5'.
+  maxReconnects: 5
+  # If autoReconnect is enabled, the initial time to wait between re-connect attempts (in seconds, defaults to '3').
+  initialTimeout: 3
   # Use zlib compression when communicating with the server (true/false)? Defaults to 'false'.
   useCompression: false
 #
 #
 DisableUpdateChecker: false
+#
+# DO NOT TOUCH!!
+version: "1"
