@@ -1,4 +1,4 @@
-Version 15.2.0
+Version 15.6.0
 ```yaml
 # Default Placeholders:
 #
@@ -23,8 +23,8 @@ Version 15.2.0
 #
 # All messages support JSON!
 #
-# You can use https://minecraft.tools/en/tellraw.php to create JSON messages
-#  just remember to surround the JSON part with ( ' ' ).
+# You can use https://minecraft.tools/en/tellraw.php to create JSON messages,
+# just remember to surround the JSON part with ( ' ' ).
 #
 #
 Prefix: '&8[&2Custom Join Messages&8] '
