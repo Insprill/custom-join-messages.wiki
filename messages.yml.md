@@ -1,4 +1,4 @@
-Version 15.6.0
+Version 15.7.0
 ```yaml
 # Default Placeholders:
 #
