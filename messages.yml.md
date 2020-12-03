@@ -1,4 +1,4 @@
-Version 15.7.1
+Version 15.7.2
 ```yaml
 # Default Placeholders:
 #
@@ -31,12 +31,19 @@ Prefix: '&8[&2Custom Join Messages&8] '
 #
 #
 First-Join:
-  Public:
+  Chat:
+    Public:
+      1:
+        - '{"text":"&a%name% &7has joined the server for the first time!","clickEvent":{"action":"open_url","value":"https://namemc.com/profile/%name%"},"hoverEvent":{"action":"show_text","value":"&8(&a#%joinamount%&8)"}}'
+    Private:
+      1:
+        - '&7Welcome to our server, &8%name%!'
+  Title:
     1:
-      - '{"text":"&a%name% &7has joined the server for the first time!","clickEvent":{"action":"open_url","value":"https://namemc.com/profile/%name%"},"hoverEvent":{"action":"show_text","value":"&8(&a#%joinamount%&8)"}}'
-  Private:
+      - ''
+  ActionBar:
     1:
-      - '&7Welcome to our server, &8%name%!'
+      - ''
   # This is only used if you have "Permission-Based" set to true in the config.yml
   Permission-Based:
     # You can add as many permission groups as you'd like. The permission nodes must
@@ -44,18 +51,25 @@ First-Join:
     # If a player has multiple permissions, only the one with the highest number will be sent.
     1:
       Permission: cjm.group1
-      Public:
+      Chat:
+        Public:
+          1:
+            - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
+        Private:
+          1:
+            - '&7Welcome to our server, &8%name%!'
+      Title:
         1:
-          - '&a%name% &7has joined the server for the first time! &8(&a#%joinamount%&8)'
-      Private:
+          - ''
+      ActionBar:
         1:
-          - '&7Welcome to our server, &8%name%!'
+          - ''
 #
 #
 Join:
   Public:
     1:
-      - '&a%name% &7has joined!'
+      - '<center>&a%name% &7has joined!'
   Private:
     1:
       - '&7Welcome back, &8%name%&7!'
