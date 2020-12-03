@@ -1,4 +1,4 @@
-Version 15.7.1
+Version 15.7.2
 ```yaml
 ##########################################
 #                                        #
@@ -13,7 +13,6 @@ First-Join:
   Public:
     Enabled: true
     Permission-Based: false
-    CenterMessage: false
     # Delay in milliseconds before message is sent
     # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
@@ -25,39 +24,40 @@ First-Join:
   Private:
     Enabled: true
     Permission-Based: false
-    CenterMessage: false
     # Delay in ticks before message is sent
     # Use this if things like nicknames aren't loading in time
     MessageDelay: 0
 #
 #
 Join:
-  Public:
+  Chat:
+    Public:
+      Enabled: true
+      Permission-Based: false
+      # Delay in milliseconds before message is sent
+      # Use this if things like nicknames aren't loading in time
+      MessageDelay: 0
+      Broadcast-To-Console: true
+      RadiusMessage:
+        Enabled: false
+        # Only use whole numbers!!!
+        Range: 100
+    Private:
+      Enabled: true
+      Permission-Based: false
+      # Delay in ticks before message is sent
+      # Use this if things like nicknames aren't loading in time
+      MessageDelay: 0
+  Title:
     Enabled: true
-    Permission-Based: false
-    CenterMessage: false
-    # Delay in milliseconds before message is sent
-    # Use this if things like nicknames aren't loading in time
-    MessageDelay: 0
-    Broadcast-To-Console: true
-    RadiusMessage:
-      Enabled: false
-      # Only use whole numbers!!!
-      Range: 100
-  Private:
+  Actionbar:
     Enabled: true
-    Permission-Based: false
-    CenterMessage: false
-    # Delay in ticks before message is sent
-    # Use this if things like nicknames aren't loading in time
-    MessageDelay: 0
 #
 #
 Quit:
   Public:
     Enabled: true
     Permission-Based: false
-    CenterMessage: false
     # Delay in milliseconds before message is sent
     MessageDelay: 0
     Broadcast-To-Console: true
@@ -99,6 +99,8 @@ MySQL:
 #
 #
 DisableUpdateChecker: false
+#
+Empty-Message-Fix: true
 #
 # DO NOT TOUCH!!
 version: "1"
