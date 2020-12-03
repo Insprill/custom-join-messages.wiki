@@ -100,6 +100,7 @@ MySQL:
 #
 DisableUpdateChecker: false
 #
+# Enable this if you are getting blank messages when joining/ leaving. Requires a server restart to apply.
 Empty-Message-Fix: false
 #
 # DO NOT TOUCH!!
