@@ -100,7 +100,7 @@ MySQL:
 #
 DisableUpdateChecker: false
 #
-Empty-Message-Fix: true
+Empty-Message-Fix: false
 #
 # DO NOT TOUCH!!
 version: "1"
