@@ -51,7 +51,7 @@ Messages:
 <br>
 <br>
 
-## Message per-permission
+## Messages per-permission
 CJM allows you to send different messages depending on a player's permission. (`cjm.default` does not need to be granted for messages to be sent)
 Here is an example:
 ```YAML
