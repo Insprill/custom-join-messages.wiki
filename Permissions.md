@@ -1,13 +1,11 @@
-**Note: Only cjm.admin is working as of version 10**
-
-- cje.admin - Allows full use of the plugin
-
-(Coming Soon)
-- cje.update - Allows players to get update notifications
-- cje.set - Allows players to use the /cje set command
-- cje.enable - Allows players to use the /cje enable command
-- cje.disable - Allows players to use the /cje disable command
-- cje.reload - Allows players to use /cje reload
-- cje.help - Allows players to use /cje help
-- cje.placeholders - Allows players to use /cje placeholders
-- cje.version - Allows players to use /cje version
+## CJM's permissions
+CJM has a pretty simple permission structure. Mostly `cjm.command.<subcommand>`.
+- `cjm.*` - Grants all CJM permissions.
+- `cjm.command.*` - Allows usage of all CJM commands.
+- `cjm.command.help` - allows usage of `/cjm help`.
+- `cjm.command.version` - Allows usage of `/cjm version`.
+- `cjm.command.debug` - Allows usage of `/cjm debug`.
+- `cjm.command.reload` - Allows usage of `/cjm reload`.
+- `cjm.command.joindate` - Allows usage of `/cjm joindate <player>`.
+- `cjm.command.joinmessage` - Allows usage of `/cjm joinmessage <toggle/on/off>`.
+- `cjm.command.quitmessage` - Allows usage of `/cjm quitmessage <toggle/on/off>`.
