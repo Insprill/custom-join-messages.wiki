@@ -1,1 +1,1 @@
-Welcome to the Custom Join Messages wiki! Here you can view everything you need about setting up and using Custom Join Messages!
+Welcome to the Custom Join Messages wiki! Here you can view everything you need about setting up and using Custom Join Messages! Please use the bar on the right to navigate around the wiki to find what you need. If you can't find something on the wiki or are confused about something, feel free to join my [Discord server](https://discord.gg/ZW4dvfr) and create a ticket and I will assist you as soon as possible.
