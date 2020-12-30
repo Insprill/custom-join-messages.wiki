@@ -1,5 +1,5 @@
 - Configuration:
-  - Messages.yml
+  - [Messages.yml](https://github.com/Insprill/Custom-Join-Messages/wiki/messages.yml)
     - [Mulit-line messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#multi-line-messages)
     - [Centered messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#centering-messages)
     - [JSON messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#json-messages)
@@ -7,7 +7,7 @@
     - [Per-permission messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#messages-per-permission)
     - [Using placeholders](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#placeholders)
   
-  - Config.yml
+  - [Config.yml](https://github.com/Insprill/Custom-Join-Messages/wiki/config.yml)
     - [Message delays](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#message-delay)
     - [Radius messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#radius-messages)
     - [Storage](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#storage)
