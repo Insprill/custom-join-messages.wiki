@@ -1,4 +1,5 @@
-- Configuration:
+### [FAQ](https://github.com/Insprill/Custom-Join-Messages/wiki/FAQ)
+### Configuration:
   - [Messages.yml](https://github.com/Insprill/Custom-Join-Messages/wiki/messages.yml)
     - [Mulit-line messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#multi-line-messages)
     - [Centered messages](https://github.com/Insprill/Custom-Join-Messages/wiki/Configuration#centering-messages)
@@ -15,6 +16,6 @@
 
 <br>
 
-- Usage:
+### Usage:
   - [Placeholders](https://github.com/Insprill/Custom-Join-Messages/wiki/Permissions)
   - [Commands](https://github.com/Insprill/Custom-Join-Messages/wiki/Commands)
