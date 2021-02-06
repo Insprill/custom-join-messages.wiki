@@ -26,7 +26,7 @@ Messages:
 <br>
 
 ## JSON messages
-Using JSON messages in CJM is very simple. To create a JSON message, you can head over to [this website](https://minecraft.tools/en/tellraw.php) to create a JSON message (hover, click, suggested commands, etc). Then, to send them, take the JSON part of the command you generated at the site above, and put it in single quotes (these: `'`). Then, just set the message to it! JSON messages only work for chat messages.
+Using JSON messages in CJM is very simple. To create a JSON message, you can head over to [this website](https://minecraft.tools/en/tellraw.php) to create a JSON message (hover, click, suggested commands, etc). Then, to send them, take the JSON part of the command you generated at the site above, and put it in single quotes (these: `'`). Then, just set the message to it! JSON messages only work for chat messages. If you combine regular messages & JSON messages into the same section, the regular messages will be sent first no matter the order in the list. This is due to how JSON messages are sent. If you want them to stay in order, You'll have to make the other messages JSON as well. This can be done as simple as `{"text":"&aYour message here!"}`.
 Example:
 ```YAML
 Messages:
