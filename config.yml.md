@@ -1,4 +1,4 @@
-`config.yml` as of CJM version 16.0.0
+`config.yml` as of CJM version 16.0.2
 ```yaml
 ##########################################
 #                                        #
@@ -10,7 +10,7 @@
 # Messages only sent to everyone on the server.
 Public:
 
-  # Messages sent in the chat box.
+  # Messages sent in the chatbox.
   Chat:
     First-Join:
       Enabled: true
@@ -34,7 +34,7 @@ Public:
         Enabled: false
         Range: 100.0
 
-  # Messages sent as a title (middle of screen).
+  # Messages sent as a title (middle of the screen).
   Title:
     First-Join:
       Enabled: false
@@ -55,7 +55,7 @@ Public:
         Enabled: false
         Range: 100.0
 
-  # Messages sent as an actionbar message (right above hot bar).
+  # Messages sent as an action bar message (right above the hot bar).
   ActionBar:
     First-Join:
       Enabled: false
@@ -80,7 +80,7 @@ Public:
 # Messages only sent to the person who joined.
 Private:
 
-  # Messages sent in the chat box.
+  # Messages sent in the chatbox.
   Chat:
     First-Join:
       Enabled: true
@@ -95,7 +95,7 @@ Private:
         Enabled: false
         Range: 100.0
 
-  # Messages sent as a title (middle of screen).
+  # Messages sent as a title (middle of the screen).
   Title:
     First-Join:
       Enabled: false
@@ -104,7 +104,7 @@ Private:
       Enabled: false
       Delay: 0
 
-  # Messages sent as an actionbar message (right above hot bar).
+  # Messages sent as an action bar message (right above the hot bar).
   ActionBar:
     First-Join:
       Enabled: false
@@ -113,8 +113,44 @@ Private:
       Enabled: false
       Delay: 0
 
+# Settings for hooks into other plugins. These settings only apply after a restart.
+Addons:
+  # Settings for AuthMe (https://www.spigotmc.org/resources/6269/).
+  AuthMe:
+    # Whether we should use AuthMe's login event to send join messages over
+    # the regular Join event. Enable this to only send join message
+    # once a player successfully logs in.
+    Use-Login-Event: true
 
+  # Settings for SuperVanish (https://www.spigotmc.org/resources/1331/) and PremiumVanish (https://www.spigotmc.org/resources/14404/).
+  SuperVanish:
+    # Settings for sending custom vanish/ unvanish messages. If you enable
+    # this, disable fake messages in Super/PremiumVanishes config.
+    Fake-Messages:
+      # Whether we should use our own messages.
+      Enabled: true
+      # Whether we should send a quit message when a player vanishes.
+      Vanish: true
+      # Whether we should send a join message when a player unvanishes.
+      Unvanish: true
+
+  # Settings for CMI (https://www.spigotmc.org/resources/3742/).
+  CMI:
+    # Settings for sending custom vanish/ unvanish messages. If you enable
+    # this, disable fake messages in Super/PremiumVanishes config.
+    Fake-Messages:
+      # Whether we should use our own messages.
+      Enabled: true
+      # Whether we should send a quit message when a player vanishes.
+      Vanish: true
+      # Whether we should send a join message when a player unvanishes.
+      Unvanish: true
+
+# The date format used for the `/cjm joindate <player>` command.
 date-format: MM/dd/yyyy
+
+# Enable this if you have centered messages enabled and you don't want a bunch
+# of whitespace before the message that is sent to the server's console.
 Remove-Whitespace-Before-Console-Messages: true
 
 
@@ -144,14 +180,18 @@ MySQL:
   maxReconnects: 5
   # If autoReconnect is enabled, the initial time to wait between re-connect attempts (in seconds, defaults to '3').
   initialTimeout: 3
-  # Use zlib compression when communicating with the server (true/false)? Defaults to 'false'.
-  useCompression: false
+  # Amount of MySQL connection pools. only increase this if SQL queries are taking a long time.
+  maxPoolSize: 2
+  # Set this to true to stop CJM from auto-downloading the HikariCP jar when MySQL is enabled. If you disable this, you should download the latest version
+  # manually from here: https://repo1.maven.org/maven2/com/zaxxer/HikariCP/
+  # CJM will work without HikariCP, however, it will be much less efficient and you may run into connection issues.
+  # This only applies if you are using MySQL with CJM.
+  Dont-Download-HikariCP: false
 
-DisableUpdateChecker: true
 
 # Fixes blank messages being sent. Only enable if blank messages are being sent when a player joins/ leaves.
 # Only applies after a full server restart.
 Empty-Message-Fix: false
 
 # DO NOT TOUCH!!!
-version: "2.0.0"
+version: "2.0.1"
