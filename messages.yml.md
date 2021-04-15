@@ -1,4 +1,4 @@
-`messages.yml` as of CJM version 16.0.0
+`messages.yml` as of CJM version 16.0.2
 ```yaml
 # Default Placeholders:
 #
@@ -17,9 +17,15 @@
 #
 # To center a message in the chatbox, simply put '<center>' at the beginning of the message.
 #
-# All messages support JSON!
+# All chat messages support JSON!
 # You can use https://minecraft.tools/en/tellraw.php to create JSON messages.
 # just remember to surround the JSON part with ( ' ' ).
+#
+# If you combine regular messages & JSON messages into the same
+# section, the regular messages will be sent first no matter the order in the list. This is
+# due to how JSON messages are sent. If you want them to stay in order, You'll
+# have to make the other messages JSON as well.
+# This can be done as simple as '{"text":"&aYour message here!"}'
 
 Prefix: '&8[&2Custom Join Messages&8] '
 
@@ -52,7 +58,7 @@ Public:
         Title: ''
         SubTitle: ''
         Fade-In: 2
-        Stay: 20
+        Stay: 40
         Fade-Out: 2
     Join:
       1:
@@ -60,7 +66,7 @@ Public:
         Title: ''
         SubTitle: ''
         Fade-In: 2
-        Stay: 20
+        Stay: 40
         Fade-Out: 2
     Quit:
       1:
@@ -68,24 +74,21 @@ Public:
         Title: ''
         SubTitle: ''
         Fade-In: 2
-        Stay: 20
+        Stay: 40
         Fade-Out: 2
 
   # Doesn't work on 1.8.
   ActionBar:
     First-Join:
       1:
-        Type: firstjoin
         Permission: cjm.default
         Message: '&7Welcome &a%name% &7to our server!'
     Join:
       2:
-        Type: join
         Permission: cjm.default
         Message: '&a%name% &7has joined!'
     Quit:
       2:
-        Type: join
         Permission: cjm.default
         Message: '&a%name% &7has left!'
 
@@ -113,7 +116,7 @@ Private:
         Title: '&aWelcome!'
         SubTitle: ''
         Fade-In: 2
-        Stay: 20
+        Stay: 60
         Fade-Out: 2
     Join:
       1:
@@ -121,19 +124,17 @@ Private:
         Title: '&2Welcome back!'
         SubTitle: ''
         Fade-In: 2
-        Stay: 20
+        Stay: 60
         Fade-Out: 2
 
   # Doesn't work on 1.8.
   ActionBar:
     First-Join:
       1:
-        Type: firstjoin
         Permission: cjm.default
         Message: '&aWelcome to our server!'
     Join:
       2:
-        Type: join
         Permission: cjm.default
         Message: '&2Welcome back!'
 
