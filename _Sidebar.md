@@ -17,5 +17,5 @@
 <br>
 
 ### Usage:
-  - [Placeholders](https://github.com/Insprill/Custom-Join-Messages/wiki/Permissions)
+  - [Permissions](https://github.com/Insprill/Custom-Join-Messages/wiki/Permissions)
   - [Commands](https://github.com/Insprill/Custom-Join-Messages/wiki/Commands)
